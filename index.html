@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Griffin Insight, LLC</title>
+<meta name="description" content="Griffin Insight, LLC — creative studio and web development based in Bastrop, Texas. Fine art, murals, and custom web solutions. Est. January 2018.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://griffininsight.com/">
+<meta property="og:title" content="Griffin Insight, LLC">
+<meta property="og:description" content="Creative studio and web development based in Bastrop, Texas. Fine art, murals, and custom web solutions. Est. 2018.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://griffininsight.com">
+<meta property="og:image" content="https://griffininsight.com/links/img/26-griffin-insight-og-image.png">
+<meta property="og:site_name" content="Griffin Insight, LLC">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0a0a0a;
+    --fg: #f0ede8;
+    --fg-muted: #666;
+    --fg-dim: #333;
+    --line: rgba(240,237,232,0.08);
+  }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+    letter-spacing: 0.01em;
+  }
+  .wordmark {
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    font-weight: 200;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: var(--fg);
+    margin-bottom: 0.25rem;
+  }
+  .wordmark span { font-weight: 600; }
+  .rule {
+    width: 100%;
+    max-width: 520px;
+    height: 0.5px;
+    background: var(--line);
+    margin: 2rem auto;
+    position: relative;
+  }
+  .rule::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 40px;
+    background: var(--fg-muted);
+  }
+  .meta {
+    display: flex;
+    gap: 2rem;
+    align-items: baseline;
+    margin-bottom: 2.5rem;
+  }
+  .meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .meta-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+  }
+  .meta-value {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--fg);
+  }
+  .divider {
+    width: 0.5px;
+    height: 28px;
+    background: var(--fg-dim);
+    align-self: center;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--bg);
+    background: var(--fg);
+    padding: 0.7rem 1.4rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: opacity 0.2s ease;
+  }
+  .cta:hover { opacity: 0.82; }
+  .cta-arrow {
+    font-size: 1rem;
+    line-height: 1;
+    transition: transform 0.2s ease;
+  }
+  .cta:hover .cta-arrow { transform: translateX(3px); }
+  footer {
+    position: fixed;
+    bottom: 2rem;
+    left: 0; right: 0;
+    text-align: center;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--fg-dim);
+  }
+</style>
+</head>
+<body>
+<p class="wordmark">Griffin<span>Insight</span></p>
+<div class="rule"></div>
+<div class="meta">
+  <div class="meta-item">
+    <span class="meta-label">Entity</span>
+    <span class="meta-value">Griffin Insight, LLC</span>
+  </div>
+  <div class="divider"></div>
+  <div class="meta-item">
+    <span class="meta-label">Est.</span>
+    <span class="meta-value">01 · 26 · 2018</span>
+  </div>
+  <div class="divider"></div>
+  <div class="meta-item">
+    <span class="meta-label">State</span>
+    <span class="meta-value">Texas</span>
+  </div>
+</div>
+<a class="cta" href="https://griffinartwork.com">
+  Griffin Artwork <span class="cta-arrow">→</span>
+</a>
+<footer>&copy; <span id="yr"></span> Griffin Insight, LLC &nbsp;·&nbsp; All rights reserved</footer>
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//stats.griffininsight.com/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '4']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
